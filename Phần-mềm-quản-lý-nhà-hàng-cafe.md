@@ -10,7 +10,7 @@ Hãy cung cấp cho khách hàng của một một lý do để khách quay tr�
 
 Hãy cung cấp một loại đồ uống - một bữa ăn ngon kèm theo dịch vụ phục vụ khách hàng thân thiện - nhiệt tình- đáng nhớ sẽ giúp bạn duy trì sự lặp lại kết quả kinh doanh ấn tượng. ViRES là một gói phần mềm toàn diện cung cấp cho bạn những công cụ - ứng dụng để đảm bảo chất lượng phục vụ khách hàng cao nhất, như việc ứng dụng máy tính bảng vào khâu dịch vụ gọi món nhanh theo yêu cầu thực khách.
 
-**2. Quầy pha chế :**
+**2. Bếp - quầy pha chế :**
 
 Để phục vụ khách hàng tốt nhất thì giữa khâu phục vụ & bộ phận pha chế phải được kết nối chặt chẽ với nhau. Vậy làm sao để bộ phận pha chế có thể nhận được thông tin đồ uống mà khâu phục vụ mới vừa bổ sung thêm theo yêu cầu của khách? Lắp đặt thêm một máy in bếp - một máy tính - hoặc một máy tính bảng ở quầy pha chế, kết hợp với phần mềm quản lý quán cafe ViRES sẽ giúp bạn giải quyết vấn đề này. Chỉ cần khâu phục vụ ghi nhận thực đơn đồ uống khách gọi - ngay lập tức thông tin được truyền về quầy pha chế & tiến hành pha chế.
 
