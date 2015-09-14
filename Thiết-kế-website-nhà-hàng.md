@@ -5,3 +5,7 @@ Hệ thống <a href="http://cafe.vinas.vn/thiet-ke-website-nha-hang-cafe"><b>th
 **1. Hiển thị tốt trên mọi thiết bị màn hình phổ biến (responsive)**
 
 Với các loại hình thiết bị di động rất phổ biến hiện nay như điện thoại - máy tính bảng đến các loại máy vi tính truyền thống như máy tính để bàn (desktop) - máy tính xách tay (laptop), thì việc thiết kế một website cho mọi lĩnh vực nói chung và <b>thiết kế website nhà hàng</b> nói riêng đều phải đều phải được thiết kế chạy tốt - hiển thị tốt chuyên nghiệp trên mọi loại thiết bị màn hình, bởi xu thế hiện nay người dùng sử dụng thiết bị di động duyệt web rất phổ biến.
+
+**2. Hệ thống website phải được thiết kế tối ưu - thân thiện với các hệ thống tìm kiếm : **
+
+Hiện nay, khách hàng sử dụng các công cụ tìm kiếm như Google để tìm kiếm thông tin - dịch vụ rất nhiều. Vậy làm sao để website của bạn có thể hiển thị trên TOP khi người dùng nhâp thông tin tìm kiếm? Trước hết, website của bạn phải được thiết kế tối ưu để các công cụ tìm kiếm như google đánh giá cao nguồn thông tin website của bạn. Thứ 2, website của bạn phải được tiến hành kỹ thuật SEO hay gọi là <a href="http://cafe.vinas.vn/thiet-ke-website-nha-hang-cafe"><b>SEO website nhà hàng</b></a> để đẩy thông tin web của bạn lên trên TOP & khi đó nhiều người sẽ biết đến nhà hàng của bạn thứ nhất thông qua công cụ tìm kiếm, thứ 2 từ công cụ tìm kiếm họ sẽ truy cập vào website của bạn để xem thông tin.
