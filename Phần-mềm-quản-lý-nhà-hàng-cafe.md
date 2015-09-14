@@ -22,4 +22,4 @@ Hệ thống dễ sử dụng - dễ đào tạo chuyển giao lại cho nhân v
 
 Đa số các phần mềm hiện nay chỉ đáp ứng được các chức năng về quản lý thu ngân bán hàng dành cho nhân viên sử dụng, còn hệ thống quan trọng nhất là hệ thống [quản lý nhà hàng](http://cafe.vinas.vn) phân tích - đánh giá hiệu quả kinh doanh dành cho nhà quản lý - chủ quán thì lại không có - hoặc không hiệu quả. Khi ứng dụng phần mềm thì ngoài nhân viên sử dụng, hệ thống đó phải được nhà quản lý sử dụng để xem & phân tích số liệu đồng thời đánh giá hiệu quả hoạt động kinh doanh. Với ViRES điều đó đã không còn là trở ngại lớn trong khâu quản lý.
 
-ViRES - hệ thống [phần mềm quản lý nhà hàng](http://cafe.vinas.vn/phan-mem-quan-ly-quan-cafe/) - cafe là một hệ thống phần mềm thực sự cần thiết dành cho các nhà quản lý hệ thống nhà hàng.
+ViRES - hệ thống [phần mềm quản lý nhà hàng](http://cafe.vinas.vn/) - cafe là một hệ thống phần mềm thực sự cần thiết dành cho các nhà quản lý hệ thống nhà hàng.
