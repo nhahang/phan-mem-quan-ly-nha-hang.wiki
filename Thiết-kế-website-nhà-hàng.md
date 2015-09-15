@@ -13,3 +13,5 @@ Hiện nay, khách hàng sử dụng các công cụ tìm kiếm như Google đ�
 <b>3. Website nổi bật - kích thích nhu cầu</b>
 
 Lĩnh vực kinh doanh nhà hàng là cung cấp đồ ăn thức uống, do đó website của bạn phải được thiết kế một cái nổi bật, hình ảnh các món ăn phải bắt mắt, khi người dùng truy cập website, các hình ảnh đó phải kích thích được nhu cầu ăn uống của khách hàng để họ tìm đến nhà hàng
+
+<i>Xem thêm hệ thống <a href="https://github.com/nhahang/thiet-ke-website-bat-dong-san/wiki">thiết kế website bất động sản</a></i>
